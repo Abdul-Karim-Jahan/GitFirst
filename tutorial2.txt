@@ -1,1 +1,8 @@
-test2
+def is_palindrome_num(n: int) -> bool:
+  if n < 0:
+    return False
+  original, reversed_num = n, 0
+  while n > 0:
+    reversed_num = reversed_num * 10 + (n % 10)
+    n //= 10
+  return original == reversed_num
